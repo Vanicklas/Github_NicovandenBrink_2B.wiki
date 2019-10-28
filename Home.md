@@ -39,6 +39,6 @@ Poseidon releases the Kraken, damaging and Slowing targets in its radius. Enemie
 
 [SmiteWiki](https://smite.gamepedia.com/Poseidon)
 
-[Page 2](Page 2)
+[Page 2](https://github.com/Vanicklas/Github_NicovandenBrink_2B/wiki/Page-2)
 
 
